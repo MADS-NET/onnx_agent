@@ -73,9 +73,9 @@ string(STRIP "${MADS_PREFIX_RAW}" MADS_PREFIX_RAW)
 file(TO_CMAKE_PATH "${MADS_PREFIX_RAW}" MADS_PREFIX)
 set(MADS_ROOT "${MADS_PREFIX}" CACHE PATH "Path to the MADS installation prefix" FORCE)
 
-if(NOT EXISTS "${MADS_PREFIX}/include/agent.hpp")
+if(NOT EXISTS "${MADS_PREFIX}/include/mads/agent.hpp")
   message(FATAL_ERROR
-    "MADS headers not found at '${MADS_PREFIX}/include'. "
+    "MADS headers not found at '${MADS_PREFIX}/include/mads'. "
     "Set -DMADS_ROOT to a valid MADS installation prefix."
   )
 endif()

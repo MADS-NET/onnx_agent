@@ -19,8 +19,8 @@
 #include <onnx/OnnxModel.hpp>
 #include <onnx/TensorJson.hpp>
 
-#include <agent_app.hpp>
-#include <mads.hpp>
+#include <mads/agent_app.hpp>
+#include <mads/mads.hpp>
 #include <rang.hpp>
 
 #include <nlohmann/json.hpp>
